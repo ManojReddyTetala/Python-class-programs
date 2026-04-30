@@ -1,0 +1,10 @@
+class person :
+  def __init__(self , name , marks):
+    self.name = name
+    self.marks = marks
+  def display(self):
+    print("Name :", self.name)
+    print("Marks :", self.marks)
+
+p1 = person("Manoj" , 100)
+p1.display()

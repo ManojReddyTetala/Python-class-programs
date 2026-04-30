@@ -1,0 +1,16 @@
+text ="Manoj"
+print(text.upper())
+print(text.lower())
+text = "    manoj    "
+print(text.strip())
+print(text.lstrip())
+print(text.rstrip())
+print(text.title())
+print(text.capitalize())
+print(text.index('m'))
+print(text.count('a'))
+print(text.find('o'))
+print(text.isdigit())
+print(text.isalpha())
+print(text.isalnum())
+print(text.replace("oj","oz"))

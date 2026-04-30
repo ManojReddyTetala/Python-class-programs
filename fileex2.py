@@ -1,0 +1,5 @@
+f = open("example2.txt", "w+")
+f.write("Manoj REddy")
+f.seek()
+print(f.read())
+f.close()

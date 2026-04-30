@@ -1,0 +1,10 @@
+def user(choice):
+  if choice==1 : print("Admin") 
+  elif choice ==2 : print("Guest")
+  elif choice ==3 : print("Administrator")
+  else : print("Enter valid choice")
+
+user(1)
+user(2)
+user(3)
+user(4)
